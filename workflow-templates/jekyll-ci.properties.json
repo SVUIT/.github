@@ -1,0 +1,6 @@
+{
+    "name": "Jekyll Build CI",
+    "description": "Template to build a Jekyll site on push and pull request.",
+    "iconName": "book",
+    "categories": ["Ruby", "Jekyll"]
+}
