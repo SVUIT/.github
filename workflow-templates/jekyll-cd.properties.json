@@ -1,6 +1,6 @@
 {
     "name": "Jekyll Build & Deploy to Pages",
-    "description": "Template to build a static Jekyll documentation site and automatically deploy it to GitHub Pages.",
+    "description": "Template to build a static Jekyll site and automatically deploy it to GitHub Pages.",
     "iconName": "book",
     "categories": ["Ruby", "Jekyll", "Deployment"]
 }
